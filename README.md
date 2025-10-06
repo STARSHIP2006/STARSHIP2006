@@ -1,10 +1,9 @@
-- 👋 Hi, I’m Srutarshi Tripathi
+- 👋 Hi, I’m Srutarshi Tripathi, I am from Kolkata, India.
 - 👀 I’m interested in Competitive Programming
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
+- 🌱 I’m a Sophomore Undergraduate in Computer Science and Engineering, IIT KGP
 - 📫 How to reach me Insta : star.ship2006
 - 😄 Pronouns: He
-- ⚡ Fun fact: I m a nerd
+- ⚡ Fun fact: I m a nerd. I love Mathematics, Physics and Computer Science.
 
 <!---
 STARSHIP2006/STARSHIP2006 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
