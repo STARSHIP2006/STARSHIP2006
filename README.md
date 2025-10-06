@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Srutarshi Tripathi, I am from Kolkata, India.
 - 👀 I’m interested in Competitive Programming
 - 🌱 I’m a Sophomore Undergraduate in Computer Science and Engineering, IIT KGP
-- 📫 How to reach me Insta : star.ship2006
+- 📫 How to reach me :- Codeforces : anaconda666 Instagram : star.ship2006
 - 😄 Pronouns: He
 - ⚡ Fun fact: I m a nerd. I love Mathematics, Physics and Computer Science.
 
